@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Talent Portugal Auto</title>
+  <style>
+    body {
+      width: 340px;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f8f9fa;
+      color: #333;
+      margin: 0;
+    }
+
+    .header {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 20px;
+      text-align: center;
+      border-bottom-left-radius: 15px;
+      border-bottom-right-radius: 15px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .header h3 {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    .header p {
+      margin: 5px 0 0;
+      font-size: 12px;
+      opacity: 0.9;
+    }
+
+    .container {
+      padding: 20px;
+    }
+
+    .btn-group {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    button {
+      width: 100%;
+      padding: 14px;
+      border: none;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    }
+
+    button:active {
+      transform: scale(0.98);
+    }
+
+    #startBtn {
+      background-color: #2ecc71;
+      color: white;
+    }
+
+    #startBtn:hover {
+      background-color: #27ae60;
+      box-shadow: 0 4px 8px rgba(46, 204, 113, 0.3);
+    }
+
+    #stopBtn {
+      background-color: #e74c3c;
+      color: white;
+    }
+
+    #stopBtn:hover {
+      background-color: #c0392b;
+      box-shadow: 0 4px 8px rgba(231, 76, 60, 0.3);
+    }
+
+    #clearBtn {
+      background-color: #ecf0f1;
+      color: #7f8c8d;
+      border: 1px solid #bdc3c7;
+    }
+
+    #clearBtn:hover {
+      background-color: #dfe6e9;
+      color: #2c3e50;
+    }
+
+    #status {
+      margin-top: 20px;
+      padding: 12px;
+      border-radius: 8px;
+      background: #fff;
+      border: 1px solid #e0e0e0;
+      font-size: 13px;
+      color: #555;
+      min-height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+    }
+
+    .footer {
+      margin-top: 20px;
+      text-align: center;
+      font-size: 11px;
+      color: #aaa;
+      padding-bottom: 10px;
+    }
+
+    .footer a {
+      color: #764ba2;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.2s;
+    }
+
+    .footer a:hover {
+      color: #667eea;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="header">
+    <h3>Talent Portugal Auto</h3>
+    <p>Automated Job Application Crawler</p>
+  </div>
+
+  <div class="container">
+    <div class="btn-group">
+      <button id="startBtn">
+        <span>▶</span> Iniciar Crawler
+      </button>
+      <button id="stopBtn">
+        <span>⏹</span> Parar Crawler
+      </button>
+      <button id="clearBtn">
+        <span>🗑</span> Limpar Histórico
+      </button>
+    </div>
+
+    <div id="status">Pronto para iniciar.</div>
+
+    <div class="footer">
+      Developed by <a href="https://tomasoliveira.xyz" target="_blank">tomasoliveira.xyz</a>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+
+</html>
